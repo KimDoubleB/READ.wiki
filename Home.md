@@ -1,1 +1,1 @@
-Welcome to the READ wiki!
+[READ Wiki](https://github.com/KimDoubleB/READ/wiki/READ-Wiki)
